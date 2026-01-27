@@ -1,7 +1,7 @@
 {
-  "user": [
+  "users": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Ashish Mishra",
       "mobNumber": "1234567891",
       "age": 29,
@@ -27,7 +27,99 @@
       "uploadPhoto": "ashish.png",
       "agreetc": true,
       "role": "admin"
-	   
+    },
+    {
+      "id": "c222",
+      "name": "AVIJIT MONDAL",
+      "age": 35,
+      "gender": "Male",
+      "email": "avijit@gmail.com",
+      "mobNumber": "09874438716",
+      "password": "Test@2026",
+      "address": {
+        "addLine1": "TG-2/27, Tegharia",
+        "addLine2": "BUILDING NO.- KHATA 319,JAIPUR ROAD,HARMOHAN BABA MATHA,KUSUNPUR",
+        "city": "North 24 Parganas district",
+        "state": "MH",
+        "zipCode": "700157"
+      },
+      "language": [
+        "English"
+      ],
+      "aboutYou": "test",
+      "uploadPhoto": "",
+      "agreetc": true,
+      "role": "seller"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Polyester Door Curtain",
+      "uploadPhoto": "https://rukminim1.flixcart.com/image/832/832/jcf487k0/curtain/w/e",
+      "productDesc": "Transform the ambiance of your home with these elegant, crushed texture curtains.",
+      "mrp": "1000",
+      "dp": "499",
+      "status": "publish"
+    },
+    {
+      "id": "2",
+      "name": "Cotton King Size Bedspread",
+      "uploadPhoto": "https://example.com/images/bedspread_02.jpg",
+      "productDesc": "High-quality breathable cotton bedspread featuring traditional patterns.",
+      "mrp": "2500",
+      "dp": "1299",
+      "status": "publish"
+    }
+  ],
+  "orders": [
+    {
+      "id": "1",
+      "userId": 3,
+      "sellerId": 2,
+      "product": {
+        "id": 1,
+        "name": "Polyester Door Curtain",
+        "uploadPhoto": "https://rukminim1.flixcart.com/image/832/832/jcf487k0/curtain/w/e/y/elegant-cream-door-curtains-set-of-2-213-soe-fsb-120-120-eyelet-original-imaffk7f9wng4v4m.jpeg",
+        "productDesc": "Transform the ambiance of your home with these elegant, crushed texture, light weight, solid color curtains...",
+        "mrp": "1000",
+        "dp": "499",
+        "status": "publish"
+      },
+      "deliveryAddress": {
+        "id": 0,
+        "addLine1": "Marathalli",
+        "addLine2": "Aswathnagar",
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "zipCode": "560037"
+      },
+      "contact": "09040398006",
+      "dateTime": "18/07/2019"
+    },
+    {
+      "id": "2",
+      "userId": 1,
+      "sellerId": 5,
+      "product": {
+        "id": 2,
+        "name": "Cotton King Size Bedspread",
+        "uploadPhoto": "https://example.com/images/bedspread_02.jpg",
+        "productDesc": "High-quality breathable cotton bedspread featuring traditional patterns.",
+        "mrp": "2500",
+        "dp": "1299",
+        "status": "publish"
+      },
+      "deliveryAddress": {
+        "id": 1,
+        "addLine1": "District Center",
+        "addLine2": "Janakpuri",
+        "city": "New Delhi",
+        "state": "Delhi",
+        "zipCode": "110052"
+      },
+      "contact": "1234567891",
+      "dateTime": "22/08/2025"
     }
   ]
 }

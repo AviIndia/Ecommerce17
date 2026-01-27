@@ -12,9 +12,10 @@ import { SellerDashboardComponent } from './customer/seller/seller-dashboard/sel
 import { BuyerDashboardComponent } from './customer/buyer/buyer-dashboard/buyer-dashboard.component';
 import { CheckoutComponent } from './customer/buyer/checkout/checkout.component';
 import { PageNotFoundComponent } from './shared/layouts/page-not-found/page-not-found.component';
+import { LoginSignupComponent } from './customer/login-signup/login-signup.component';
 
-export const routes: Routes = [
-    {path:"", redirectTo:"/", pathMatch:"full"},
+/* export const routes: Routes = [
+    {path:"", redirectTo:"home", pathMatch:"full"},
     
     {path:"home", component:HomeComponent},
     {path:"my-profile", component:UserProfileComponent},
@@ -38,4 +39,35 @@ export const routes: Routes = [
         {path:"checkout", component:CheckoutComponent}
     ]},
     {path:"**", component:PageNotFoundComponent},
+];
+ */
+
+export const routes: Routes = [
+  { path: "", redirectTo: "home", pathMatch: "full" },
+  { path: "home", component: HomeComponent },
+  
+  { path: "my-profile", component: UserProfileComponent },
+  { path: "contact-us", component: ContactUsComponent },
+  
+  // Group Auth routes
+  /* { path: "sign-in", component:SigninSignupComponent },
+  { path: "sign-up", component: SigninSignupComponent }, */
+   { path: "login", component:LoginSignupComponent},
+   { path: "sign-up", component:LoginSignupComponent},
+
+  // Group Admin routes properly
+  { path: 'admin', children: [
+    { path: "login", component: AdminLoginComponent },
+    { path: "dashboard", component: AdminDashboardComponent },
+    { path: "user", component: UserCrudComponent },
+    { path: "product", component: ProductComponent }
+  ]},
+
+  // Group Seller/Buyer
+  { path: "seller-dashboard", component: SellerDashboardComponent },
+  { path: "seller/product", component: ProductComponent },
+  { path: "buyer-dashboard", component: BuyerDashboardComponent },
+  { path: "checkout", component: CheckoutComponent },
+
+  { path: "**", component: PageNotFoundComponent },
 ];
