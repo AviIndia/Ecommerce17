@@ -12,9 +12,10 @@ export class LoginSignupService {
   public reg_url = "http://localhost:3000";
   constructor(private http:HttpClient, private api:ApiService) { }
 
-  authLogin(user_name:string, password:string): Observable<any>
+  authLogin(email:string, password:string): Observable<any>
   {
-    return this.api.get(this.login_url+'/users?email='+user_name+'password='+password);
+    console.log('Service Data',email,password);
+    return this.api.get(this.login_url+'/users?email='+email+'&password='+password);
   }
   userregister(userData:any): Observable<any>
   {

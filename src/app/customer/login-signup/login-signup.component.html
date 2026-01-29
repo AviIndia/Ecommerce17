@@ -135,7 +135,7 @@
           <h3 class="mb-0">Login- Angular 17 Reactive Forms</h3>
         </div>
         <div class="card-body">
-          <form >
+          <form [formGroup]="signinForm" (ngSubmit)="onsubmitSignin()">
             
             <div class="form-group mb-3">
               <label class="fw-bold">Email</label>
